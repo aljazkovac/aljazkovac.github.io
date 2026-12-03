@@ -46,7 +46,7 @@ Researched emotional intelligence and its effects on student performance through
 
 **Project Coordinator** _(Apr 2012 – Oct 2013)_
 
-Coordinated the Slovenian part of the international [comiXconnection](https://comixconnection.eu/) exhibition.
+Coordinated the Slovenian part of the international [comiXconnection](https://www.kinosiska.si/en/dogodek/comixconnection-strip-banda-desenata-k-preg-ny-%D1%81%D1%82%D1%80%D0%B8%D0%BF-2/) exhibition.
 
 ### **AirBeletrina** | _Ljubljana, Slovenia_
 
