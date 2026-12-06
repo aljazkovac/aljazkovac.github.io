@@ -5,7 +5,7 @@ icon: fas fa-user
 order: 4
 ---
 
-> I work at the intersection of **platform engineering**, **AI**, and **organizational strategy**—bridging the gap between technical infrastructure and business value.
+> I’m an **Associate Engineering Manager at Caspeco**. I work at the intersection of **platform engineering**, **AI**, and **organizational strategy**—bridging the gap between technical infrastructure and business value.
 >
 > With a background in journalism and education, I focus on building high-performing teams, robust systems, and practical AI strategies that drive measurable impact.
 
@@ -25,6 +25,8 @@ This background in communication and education became my superpower when I trans
 
 _Sep 2022 – Present_
 
+- **Associate Engineering Manager** (current)
+  I took on the role on an interim basis before moving into it permanently.
 - **Team Leader: Platform Engineering** (Nov 2025 – Present)
   Spearheading the internal developer platform and designing secure, cost-effective cloud infrastructure. I drive a data-centric culture by measuring engineering efficiency and DORA metrics.
 - **AI Initiative Lead** (Nov 2025 – Present)
